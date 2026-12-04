@@ -19,6 +19,27 @@ Description: The service is a reverse proxy
  The app can give you power to do this. All of you have to do is
  setting up it to a server/VPS and configuring of routes.
 
+Package: ratatoskr-v6-avx2
+Version: 6.1.4
+Architecture: amd64
+Maintainer: Natsuru <natsuru-san@mail.com>
+Installed-Size: 122453
+Depends: libc6 (>= 2.35), zlib1g (>= 1:1.2.11)
+Conflicts: ratatoskr-v6-avx512, ratatoskr-v6-sse42, ratatoskr-v6-generic, ratatoskr-v6-neon, ratatoskr-v6-lse, ratatoskr-avx512, ratatoskr-avx2, ratatoskr-sse42, ratatoskr-generic, ratatoskr-v8.0, ratatoskr-v8.1
+Filename: pool/main/ratatoskr_6.1.4_x86_64-avx2.deb
+Size: 46681226
+MD5sum: 20b9a52db89efe9469d5c298eaa54560
+SHA1: 20baeff4a9bf6b0fa4d28e57b2af15bf626b98bf
+SHA256: 576c60e7ad8691a07f34dbe51ed1ae4b51ec5fe11a9d636faf011931cb6ed2ee
+Section: base
+Priority: optional
+Description: The service is a reverse proxy
+ The Ratatoskr allows managing your traffic transparently with(-out)
+ applying an encryption. For example you have a personal http-site
+ and you want to have an access to it through https/tls-technologies.
+ The app can give you power to do this. All of you have to do is
+ setting up it to a server/VPS and configuring of routes.
+
 Package: ratatoskr-v6-avx512
 Version: 6.1.3
 Architecture: amd64
@@ -31,6 +52,27 @@ Size: 46241050
 MD5sum: f4508b7a34188290f429f80c92239f4a
 SHA1: 9523f45c296c6fcd7036f46e435cae7d5bead828
 SHA256: 4852aecb3948cd9f697ec810d390b2464b59bf745ef2e776f6da8ed1535f472a
+Section: base
+Priority: optional
+Description: The service is a reverse proxy
+ The Ratatoskr allows managing your traffic transparently with(-out)
+ applying an encryption. For example you have a personal http-site
+ and you want to have an access to it through https/tls-technologies.
+ The app can give you power to do this. All of you have to do is
+ setting up it to a server/VPS and configuring of routes.
+
+Package: ratatoskr-v6-avx512
+Version: 6.1.4
+Architecture: amd64
+Maintainer: Natsuru <natsuru-san@mail.com>
+Installed-Size: 122709
+Depends: libc6 (>= 2.35), zlib1g (>= 1:1.2.11)
+Conflicts: ratatoskr-v6-avx2, ratatoskr-v6-sse42, ratatoskr-v6-generic, ratatoskr-v6-neon, ratatoskr-v6-lse, ratatoskr-avx512, ratatoskr-avx2, ratatoskr-sse42, ratatoskr-generic, ratatoskr-v8.0, ratatoskr-v8.1
+Filename: pool/main/ratatoskr_6.1.4_x86_64-avx512.deb
+Size: 46685146
+MD5sum: a7d3df2be8bcad38fd1314a1d981f303
+SHA1: 4a3688b1f8e44c66c6da26cf14dcc07cb7086ae2
+SHA256: ca2032e522a4d645d3203c96483d2a43cd8c0fef2050ac683bc3019de67564dd
 Section: base
 Priority: optional
 Description: The service is a reverse proxy
