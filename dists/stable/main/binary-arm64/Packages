@@ -1,15 +1,15 @@
 Package: ratatoskr-v6-avx2
-Version: 6.1.5
+Version: 6.2.0
 Architecture: amd64
 Maintainer: Natsuru <natsuru-san@mail.com>
 Installed-Size: 122453
 Depends: libc6 (>= 2.35), zlib1g (>= 1:1.2.11)
 Conflicts: ratatoskr-v6-avx512, ratatoskr-v6-sse42, ratatoskr-v6-generic, ratatoskr-v6-neon, ratatoskr-v6-lse, ratatoskr-avx512, ratatoskr-avx2, ratatoskr-sse42, ratatoskr-generic, ratatoskr-v8.0, ratatoskr-v8.1
-Filename: pool/main/ratatoskr_6.1.5_x86_64-avx2.deb
-Size: 46614930
-MD5sum: b0cfd77c553070e4e9acd9c174f35740
-SHA1: 984800c19c66fdb2a35576bb0192e9227a471ead
-SHA256: d00e8a5460ce490051c82752948ea35ef9571874164f2dc3b265910590a78e7d
+Filename: pool/main/ratatoskr_6.2.0_x86_64-avx2.deb
+Size: 46663306
+MD5sum: 202406b9ff7f9ea41661cc4805f53e50
+SHA1: 9c48c0a62210a3ee696905c9def478b08d759913
+SHA256: eb63bf8e5a84ddfd05a490b61079e762b26f87d7670be789030333ba80a9377c
 Section: base
 Priority: optional
 Description: The service is a reverse proxy
@@ -20,17 +20,17 @@ Description: The service is a reverse proxy
  setting up it to a server/VPS and configuring of routes.
 
 Package: ratatoskr-v6-avx512
-Version: 6.1.5
+Version: 6.2.0
 Architecture: amd64
 Maintainer: Natsuru <natsuru-san@mail.com>
-Installed-Size: 122773
+Installed-Size: 122709
 Depends: libc6 (>= 2.35), zlib1g (>= 1:1.2.11)
 Conflicts: ratatoskr-v6-avx2, ratatoskr-v6-sse42, ratatoskr-v6-generic, ratatoskr-v6-neon, ratatoskr-v6-lse, ratatoskr-avx512, ratatoskr-avx2, ratatoskr-sse42, ratatoskr-generic, ratatoskr-v8.0, ratatoskr-v8.1
-Filename: pool/main/ratatoskr_6.1.5_x86_64-avx512.deb
-Size: 46687392
-MD5sum: b87b5a7b6f80e970f97c2eb3cb33b4a8
-SHA1: ef035f8b7fbb3f03c87b894fea2af18dc56dd3e2
-SHA256: 76cd31418fff0f98a28cde065b1e07e6e1db194704b0661b53de27c9aa8e03b7
+Filename: pool/main/ratatoskr_6.2.0_x86_64-avx512.deb
+Size: 46683592
+MD5sum: 21d728446b9dace289efcd3605abe373
+SHA1: af780093e4c5e3d4bcb909abe0a55cc6a9c31448
+SHA256: 33accc41beb2924a4b2de2e4264142372abf7df7d1ce39706ee065764f06aefe
 Section: base
 Priority: optional
 Description: The service is a reverse proxy
@@ -41,17 +41,17 @@ Description: The service is a reverse proxy
  setting up it to a server/VPS and configuring of routes.
 
 Package: ratatoskr-v6-generic
-Version: 6.1.5
+Version: 6.2.0
 Architecture: amd64
 Maintainer: Natsuru <natsuru-san@mail.com>
 Installed-Size: 122261
 Depends: libc6 (>= 2.35), zlib1g (>= 1:1.2.11)
 Conflicts: ratatoskr-v6-avx512, ratatoskr-v6-avx2, ratatoskr-v6-sse42, ratatoskr-v6-neon, ratatoskr-v6-lse, ratatoskr-avx512, ratatoskr-avx2, ratatoskr-sse42, ratatoskr-generic, ratatoskr-v8.0, ratatoskr-v8.1
-Filename: pool/main/ratatoskr_6.1.5_x86_64-generic.deb
-Size: 46404226
-MD5sum: d19899c4d120578e0b1a865931a216f3
-SHA1: 7fc47bf320ed5aae9be30cb682ad9b1118d4f93c
-SHA256: f112fcc2d3eace354e6cbc6128a741a624c16a77f8ba1e34f698cabac3f3082c
+Filename: pool/main/ratatoskr_6.2.0_x86_64-generic.deb
+Size: 46421246
+MD5sum: d62f5208c0fb8695b5c78d8400e6c24a
+SHA1: f102b4caf4a77e3b3c4b953d565281de93b3ec06
+SHA256: 468d30d9a0438497f990a1de7aead0c037687452d02f51700b7ed1a0cb4f101f
 Section: base
 Priority: optional
 Description: The service is a reverse proxy
@@ -62,17 +62,17 @@ Description: The service is a reverse proxy
  setting up it to a server/VPS and configuring of routes.
 
 Package: ratatoskr-v6-lse
-Version: 6.1.5
+Version: 6.2.0
 Architecture: arm64
 Maintainer: Natsuru <natsuru-san@mail.com>
 Installed-Size: 115989
 Depends: libc6 (>= 2.35), zlib1g (>= 1:1.2.11)
 Conflicts: ratatoskr-v6-avx512, ratatoskr-v6-avx2, ratatoskr-v6-sse42, ratatoskr-v6-generic, ratatoskr-v6-neon, ratatoskr-avx512, ratatoskr-avx2, ratatoskr-sse42, ratatoskr-generic, ratatoskr-v8.0, ratatoskr-v8.1
-Filename: pool/main/ratatoskr_6.1.5_aarch64-lse.deb
-Size: 44369948
-MD5sum: 34e1b6c77ddfa586e7d7d371ef6e9f56
-SHA1: 339eadec1795ec7dd15b66d1fa2c57bc2ecbe9cb
-SHA256: 52470cd5da55331b0d3fcd4abe399a888482f99950381b7e613bf92a40bafb46
+Filename: pool/main/ratatoskr_6.2.0_aarch64-lse.deb
+Size: 44385342
+MD5sum: 87d6f4c8a84a0745c0753ee32a7636b9
+SHA1: a28233fd353b4f5dee234ad76fd607de0afa9d09
+SHA256: 8564b09a546222b89919d7347df0738f1c37346c8e4963b7d188c9dbb0656895
 Section: base
 Priority: optional
 Description: The service is a reverse proxy
@@ -83,17 +83,17 @@ Description: The service is a reverse proxy
  setting up it to a server/VPS and configuring of routes.
 
 Package: ratatoskr-v6-neon
-Version: 6.1.5
+Version: 6.2.0
 Architecture: arm64
 Maintainer: Natsuru <natsuru-san@mail.com>
 Installed-Size: 116117
 Depends: libc6 (>= 2.35), zlib1g (>= 1:1.2.11)
 Conflicts: ratatoskr-v6-avx512, ratatoskr-v6-avx2, ratatoskr-v6-sse42, ratatoskr-v6-generic, ratatoskr-v6-lse, ratatoskr-avx512, ratatoskr-avx2, ratatoskr-sse42, ratatoskr-generic, ratatoskr-v8.0, ratatoskr-v8.1
-Filename: pool/main/ratatoskr_6.1.5_aarch64-neon.deb
-Size: 44407604
-MD5sum: 8cc3aa575d0fd4be9578cc3378ad1ea4
-SHA1: abd881342ef46fb541adbea88c2019492f03c1a1
-SHA256: cf8d532aa9136a114b96713fd40c31acaff2fe48804b6cf8d68456161d01fa0e
+Filename: pool/main/ratatoskr_6.2.0_aarch64-neon.deb
+Size: 44401866
+MD5sum: caed029d38170f85752cecd255c25535
+SHA1: 34a9528575f2b7020bb579f71ac71c329b3f7268
+SHA256: f9d2b27570db4e43c2463d4d49ae922c02f9c2799cf849c02b23eb316b76f781
 Section: base
 Priority: optional
 Description: The service is a reverse proxy
@@ -104,17 +104,17 @@ Description: The service is a reverse proxy
  setting up it to a server/VPS and configuring of routes.
 
 Package: ratatoskr-v6-sse42
-Version: 6.1.5
+Version: 6.2.0
 Architecture: amd64
 Maintainer: Natsuru <natsuru-san@mail.com>
-Installed-Size: 122261
+Installed-Size: 122325
 Depends: libc6 (>= 2.35), zlib1g (>= 1:1.2.11)
 Conflicts: ratatoskr-v6-avx512, ratatoskr-v6-avx2, ratatoskr-v6-generic, ratatoskr-v6-neon, ratatoskr-v6-lse, ratatoskr-avx512, ratatoskr-avx2, ratatoskr-sse42, ratatoskr-generic, ratatoskr-v8.0, ratatoskr-v8.1
-Filename: pool/main/ratatoskr_6.1.5_x86_64-sse42.deb
-Size: 46354654
-MD5sum: 06254df579ffd72b314f4752a69a752a
-SHA1: 15d03404983f0903ea8755aad7c6b58ff3e0ba13
-SHA256: c437592f40fe43199582c3b7257a5a858b1e1a870fa282214b506988f8645326
+Filename: pool/main/ratatoskr_6.2.0_x86_64-sse42.deb
+Size: 46406992
+MD5sum: 688c700a85b23658032753769370859d
+SHA1: 63ce12add70017453a08f2541b67923c0a202843
+SHA256: 203b827e0a9324061a9d61bacc53a806dda5d14d1125b96d9094e7e37104b3e9
 Section: base
 Priority: optional
 Description: The service is a reverse proxy
