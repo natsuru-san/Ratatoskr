@@ -13,7 +13,7 @@
   | db                  | object       |               | The block of a database configuration                                                                                                                    |
   | alerts              | object       |               | Alerting params for important events                                                                                                                     |
 
-  A **`db`** bloch has these elements:
+  A **`db`** block has these elements:
 
   | Parameter   | Type          | Example value                                                         | Description                                                                                                                  |
   |-------------|---------------|-----------------------------------------------------------------------|------------------------------------------------------------------------------------------------------------------------------|
@@ -66,6 +66,7 @@
   |-----------|--------------------|---------------|-----------------------------------------------------------|
   | keystore  | object             |               | The block describes a keystore path and password for it   |
   | tls       | bool               | false         | Enable or disable TLS-mode with target server             |
+  | alpn       | string               | h2         | The ALPN-value of TLS-mode to negotiate with target server             |
   | host      | string             | 192.168.0.1   | IP-address or hostname of target server                   |
   | port      | unsigned short int | 8080          | Port number for listening and establishing of connections |
 
@@ -83,6 +84,7 @@
   |---------------|----------------|---------------|----------------------------------------------------------------------------------------------------------|
   | enabled       | bool           | true          | Enables and disables TLS-mode. When false the gateway operates with traffic without any impact           |
   | mutual        | bool           | true          | If true the gateway will require a client certificate                                                    |
+  | alpn        | string           | h2          | The ALPN-value of TLS-mode to negotiate with target client                                                    |
   | cacheSize     | unsigned int   | 20            | Count of clients the connections of which can be resumed without repeat of heavy handshake               |
   | cacheTimeout  | unsigned int   | 3600          | Timeout in seconds for clients the connections of which can be resumed without repeat of heavy handshake |
 

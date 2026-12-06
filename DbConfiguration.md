@@ -36,6 +36,8 @@
   | target_host         | TEXT        | 192.168.0.1   | IP-address or hostname of target server or machine                                                       |
   | target_keystore_id  | INT         | 1             | The link to an id column of the `keystore` table for target TLS connections                              |
   | target_tls_enabled  | BOOL        | TRUE          | Enable or disable TLS-mode with target server or machine                                                 |
+  | gateway_tls_alpn        | VARCHAR(255)           | h2          | The ALPN-value of TLS-mode to negotiate with target client                                                    |
+  | target_tls_alpn       | VARCHAR(255)               | h2         | The ALPN-value of TLS-mode to negotiate with target server             |
 
   A **`keystore`** table has next columns:
 

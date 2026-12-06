@@ -6,7 +6,7 @@
 
     <groupId>karelia.natsuru</groupId>
     <artifactId>ratatoskr.db</artifactId>
-    <version>6.0.0</version>
+    <version>6.2.0</version>
 
     <properties>
         <maven.compiler.source>25</maven.compiler.source>
@@ -25,7 +25,7 @@
         <dependency>
             <groupId>org.postgresql</groupId>
             <artifactId>postgresql</artifactId>
-            <version>42.7.13</version>
+            <version>42.7.15</version>
         </dependency>
 
         <dependency>
