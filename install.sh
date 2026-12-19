@@ -59,22 +59,22 @@ case "$ARCH" in
         fi
 
         if echo "$CPU_INFO" | grep "avx512" >/dev/null 2>&1; then
-            PACKAGE_NAME="ratatoskr-v6-avx512"
+            PACKAGE_NAME="ratatoskr-v7-avx512"
         elif echo "$CPU_INFO" | grep "avx2" >/dev/null 2>&1; then
-            PACKAGE_NAME="ratatoskr-v6-avx2"
+            PACKAGE_NAME="ratatoskr-v7-avx2"
         elif echo "$CPU_INFO" | grep "sse4_2" >/dev/null 2>&1; then
-            PACKAGE_NAME="ratatoskr-v6-sse42"
+            PACKAGE_NAME="ratatoskr-v7-sse42"
         else
-            PACKAGE_NAME="ratatoskr-v6-generic"
+            PACKAGE_NAME="ratatoskr-v7-generic"
         fi
         ;;
 
     aarch64|arm64)
         echo "Found architecture: aarch64"
         if [ -f /proc/cpuinfo ] && grep -E -q 'atomics|lse' /proc/cpuinfo 2>/dev/null; then
-            PACKAGE_NAME="ratatoskr-v6-lse"
+            PACKAGE_NAME="ratatoskr-v7-lse"
         else
-            PACKAGE_NAME="ratatoskr-v6-neon"
+            PACKAGE_NAME="ratatoskr-v7-neon"
         fi
         ;;
 
