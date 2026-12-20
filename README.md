@@ -52,7 +52,8 @@ Full list of available package is there:
 * **Operating System:** Ubuntu 22.04 or newer or Debian.
 * **Architecture:** x86_64 or ARM64.
 * **Zero Dependencies:** Distributed as a standalone compiled native binary. No JRE/JDK installation is required on the host machine.
-* **RAM:** 134 Mb minimum requires to run (highly recommended to add '-XX:ParallelGCThreads=1' if your system has 512 mb or less).
+* **RAM:** 32 Mb minimum requires to run (highly recommended to add '-XX:ParallelGCThreads=1' if your system has 512 mb or less).
+* **Two TLS engines:** User can choose between **BouncyCastle** (Compatibility) and **OpenSSL** (faster).
 
 ## Extra Dependencies (Optional)
 * **Database Engine:** PostgreSQL 13+ (Required only if using dynamic database-driven configuration instead of YAML).
