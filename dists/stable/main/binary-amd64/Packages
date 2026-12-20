@@ -1,15 +1,15 @@
 Package: ratatoskr-v7-avx2
-Version: 7.0.0
+Version: 7.0.1
 Architecture: amd64
 Maintainer: Natsuru <natsuru-san@mail.com>
-Installed-Size: 132180
+Installed-Size: 132116
 Depends: libc6 (>= 2.35), zlib1g (>= 1:1.2.11)
 Conflicts: ratatoskr-v7-avx512, ratatoskr-v7-sse42, ratatoskr-v7-generic, ratatoskr-v7-neon, ratatoskr-v7-lse, ratatoskr-avx512, ratatoskr-avx2, ratatoskr-sse42, ratatoskr-generic, ratatoskr-v8.0, ratatoskr-v8.1, ratatoskr-v6-avx512, ratatoskr-v6-avx2, ratatoskr-v6-sse42, ratatoskr-v6-generic, ratatoskr-v6-neon, ratatoskr-v6-lse
-Filename: pool/main/ratatoskr_7.0.0_x86_64-avx2.deb
-Size: 50138912
-MD5sum: bd7fcdbcd151357fd948fe5940ea5448
-SHA1: 89e46a12e8728e03f7a8fbf4857cb6e13da1f021
-SHA256: fc635075bc08046a7fdbedf9e7b137552163389c4bbae47ed5d5ed10b23b2521
+Filename: pool/main/ratatoskr_7.0.1_x86_64-avx2.deb
+Size: 50123068
+MD5sum: 84f08ba6d3ddf9add943a9902f23e4f4
+SHA1: 9f4214fc080e821d710b0427b4092ad4cf2289a5
+SHA256: fd6fd7de4af917d914a2a1def3261a1d50f1e8ddcccac0fbbe49dcd01dfd2b91
 Section: base
 Priority: optional
 Description: The service is a reverse proxy
@@ -20,17 +20,17 @@ Description: The service is a reverse proxy
  setting up it to a server/VPS and configuring of routes.
 
 Package: ratatoskr-v7-avx512
-Version: 7.0.0
+Version: 7.0.1
 Architecture: amd64
 Maintainer: Natsuru <natsuru-san@mail.com>
-Installed-Size: 132436
+Installed-Size: 132372
 Depends: libc6 (>= 2.35), zlib1g (>= 1:1.2.11)
 Conflicts: ratatoskr-v7-avx2, ratatoskr-v7-sse42, ratatoskr-v7-generic, ratatoskr-v7-neon, ratatoskr-v7-lse, ratatoskr-avx512, ratatoskr-avx2, ratatoskr-sse42, ratatoskr-generic, ratatoskr-v8.0, ratatoskr-v8.1, ratatoskr-v6-avx512, ratatoskr-v6-avx2, ratatoskr-v6-sse42, ratatoskr-v6-generic, ratatoskr-v6-neon, ratatoskr-v6-lse
-Filename: pool/main/ratatoskr_7.0.0_x86_64-avx512.deb
-Size: 50192148
-MD5sum: 1e80afa0dae37ecf117b332f01e9fa96
-SHA1: af84231fd634664dcd4271760e8f48785fea52c1
-SHA256: 73fd9e25e61fa434881df94676115742cdf554e88c2206688c8af013af9c8e5f
+Filename: pool/main/ratatoskr_7.0.1_x86_64-avx512.deb
+Size: 50174552
+MD5sum: abf08e8f565656edd740b21da7d90688
+SHA1: db9f99c2cfc583789972f3503a46c4c75e44373a
+SHA256: 62cfb4f506119296dd9c3f0196ed8901a171eb8f097eb603e4f065e55af5c27d
 Section: base
 Priority: optional
 Description: The service is a reverse proxy
@@ -41,17 +41,17 @@ Description: The service is a reverse proxy
  setting up it to a server/VPS and configuring of routes.
 
 Package: ratatoskr-v7-generic
-Version: 7.0.0
+Version: 7.0.1
 Architecture: amd64
 Maintainer: Natsuru <natsuru-san@mail.com>
-Installed-Size: 131924
+Installed-Size: 131860
 Depends: libc6 (>= 2.35), zlib1g (>= 1:1.2.11)
 Conflicts: ratatoskr-v7-avx512, ratatoskr-v7-avx2, ratatoskr-v7-sse42, ratatoskr-v7-neon, ratatoskr-v7-lse, ratatoskr-avx512, ratatoskr-avx2, ratatoskr-sse42, ratatoskr-generic, ratatoskr-v8.0, ratatoskr-v8.1, ratatoskr-v6-avx512, ratatoskr-v6-avx2, ratatoskr-v6-sse42, ratatoskr-v6-generic, ratatoskr-v6-neon, ratatoskr-v6-lse
-Filename: pool/main/ratatoskr_7.0.0_x86_64-generic.deb
-Size: 49842556
-MD5sum: 1437ac1550be71433f5bff1dca434ff9
-SHA1: b529ac53898952422ae0ca45588d44a039b6f0a0
-SHA256: 84e673055025ae6a81d11cab454b5584a7e395b2ce0b0922f99112c48ca4254d
+Filename: pool/main/ratatoskr_7.0.1_x86_64-generic.deb
+Size: 49868670
+MD5sum: dbbbebf3eaf052340fb7ce4654feec94
+SHA1: d23300aa9f7e258cbe899f1e6706f082f4cfb1ae
+SHA256: b6a69a16a2c5d00d08d236977a354fa29eb718e811ec2e7879f5cb1ea8d1b693
 Section: base
 Priority: optional
 Description: The service is a reverse proxy
@@ -62,17 +62,17 @@ Description: The service is a reverse proxy
  setting up it to a server/VPS and configuring of routes.
 
 Package: ratatoskr-v7-lse
-Version: 7.0.0
+Version: 7.0.1
 Architecture: arm64
 Maintainer: Natsuru <natsuru-san@mail.com>
-Installed-Size: 126164
+Installed-Size: 126100
 Depends: libc6 (>= 2.35), zlib1g (>= 1:1.2.11)
 Conflicts: ratatoskr-v7-avx512, ratatoskr-v7-avx2, ratatoskr-v7-sse42, ratatoskr-v7-generic, ratatoskr-v7-neon, ratatoskr-avx512, ratatoskr-avx2, ratatoskr-sse42, ratatoskr-generic, ratatoskr-v8.0, ratatoskr-v8.1, ratatoskr-v6-avx512, ratatoskr-v6-avx2, ratatoskr-v6-sse42, ratatoskr-v6-generic, ratatoskr-v6-neon, ratatoskr-v6-lse
-Filename: pool/main/ratatoskr_7.0.0_aarch64-lse.deb
-Size: 48169174
-MD5sum: 1b97c06c9b4823e0e20eb284fd6c2b1a
-SHA1: 8572402ed03b09d70aa4aaed88207c921e7b9041
-SHA256: 1a0b0485c4a0626ead975118f80ffd320e4dc937c881fa5dee65d24ca4ffefaf
+Filename: pool/main/ratatoskr_7.0.1_aarch64-lse.deb
+Size: 48142486
+MD5sum: 588f933ed6453fddde0babb7bf9a52a7
+SHA1: 92be3902d8a63f0788d8f2dc7c20dca23e05809b
+SHA256: b58becc64e74a268ab7cf6c3d983a3c94d2e41e651115d6a2c4e42de9d4fe544
 Section: base
 Priority: optional
 Description: The service is a reverse proxy
@@ -83,17 +83,17 @@ Description: The service is a reverse proxy
  setting up it to a server/VPS and configuring of routes.
 
 Package: ratatoskr-v7-neon
-Version: 7.0.0
+Version: 7.0.1
 Architecture: arm64
 Maintainer: Natsuru <natsuru-san@mail.com>
-Installed-Size: 126292
+Installed-Size: 126228
 Depends: libc6 (>= 2.35), zlib1g (>= 1:1.2.11)
 Conflicts: ratatoskr-v7-avx512, ratatoskr-v7-avx2, ratatoskr-v7-sse42, ratatoskr-v7-generic, ratatoskr-v7-lse, ratatoskr-avx512, ratatoskr-avx2, ratatoskr-sse42, ratatoskr-generic, ratatoskr-v8.0, ratatoskr-v8.1, ratatoskr-v6-avx512, ratatoskr-v6-avx2, ratatoskr-v6-sse42, ratatoskr-v6-generic, ratatoskr-v6-neon, ratatoskr-v6-lse
-Filename: pool/main/ratatoskr_7.0.0_aarch64-neon.deb
-Size: 48160808
-MD5sum: 4cb65dff56484c409cd6e35331bd932c
-SHA1: a731d5af3f919c4545ae2663fed394e2d5668acc
-SHA256: c477764c9cd088c1168c0bb58fddb980a0f6e7260e0adad261884bfc9edffc6c
+Filename: pool/main/ratatoskr_7.0.1_aarch64-neon.deb
+Size: 48145870
+MD5sum: 100f46368612d6d21c17641046a9be04
+SHA1: 0864d9b79471dd72054344fe05053d26c06d4509
+SHA256: f453912b1c8b67a9622bb278648513c58115fbbff23d4bf0ac945b2a720b2318
 Section: base
 Priority: optional
 Description: The service is a reverse proxy
@@ -104,17 +104,17 @@ Description: The service is a reverse proxy
  setting up it to a server/VPS and configuring of routes.
 
 Package: ratatoskr-v7-sse42
-Version: 7.0.0
+Version: 7.0.1
 Architecture: amd64
 Maintainer: Natsuru <natsuru-san@mail.com>
-Installed-Size: 131924
+Installed-Size: 131860
 Depends: libc6 (>= 2.35), zlib1g (>= 1:1.2.11)
 Conflicts: ratatoskr-v7-avx512, ratatoskr-v7-avx2, ratatoskr-v7-generic, ratatoskr-v7-neon, ratatoskr-v7-lse, ratatoskr-avx512, ratatoskr-avx2, ratatoskr-sse42, ratatoskr-generic, ratatoskr-v8.0, ratatoskr-v8.1, ratatoskr-v6-avx512, ratatoskr-v6-avx2, ratatoskr-v6-sse42, ratatoskr-v6-generic, ratatoskr-v6-neon, ratatoskr-v6-lse
-Filename: pool/main/ratatoskr_7.0.0_x86_64-sse42.deb
-Size: 49877996
-MD5sum: 3f47b7055b3e5a3dae1edfefd27b3487
-SHA1: 33d71d52affe2b6e45d9dd2780388945d0867c50
-SHA256: 67f36db4433aed55da1b15abb73f2722fe9752f19ed9127155f8f9a08a860740
+Filename: pool/main/ratatoskr_7.0.1_x86_64-sse42.deb
+Size: 49858786
+MD5sum: b85ef136b889e78eb5c5e48802709921
+SHA1: 010aad6aef415d28abd32c8261c6f681f06154b3
+SHA256: e404a1a38d002a1f60f55fc7707f50b83eb3b410e06c357a42221413b3cd148c
 Section: base
 Priority: optional
 Description: The service is a reverse proxy
