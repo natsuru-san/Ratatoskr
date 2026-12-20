@@ -14,7 +14,7 @@ This repository contains binary distributions of the **Ratatoskr** software. The
 |:---------------------------------------------------------------------------------------|:----------------------------------|:-----------------------------------------------------------------------------|
 | 2026 Natsuru `<natsuru-san@mail.com>`                                                  | [Ratatoskr EULA](EULA.md)         | Main application files.                                                      |
 | 2026 Oracle America, Inc. and/or its affiliates                                        | `Oracle-GFTC-25`                  | Embedded runtime components (Substrate VM / GraalVM Parts).                  |
-| FasterXML, Bouncy Castle, Lombok, HikariCP, PostgreSQL GDG, Liquibase, Mockito, QOS.ch | `Open-Source-Permissive-Manifest` | Automated tracking manifest for compiled third-party open-source components. |
+| FasterXML, Bouncy Castle, OpenSSL, Lombok, HikariCP, PostgreSQL GDG, Liquibase, Mockito, QOS.ch | `Open-Source-Permissive-Manifest` | Automated tracking manifest for compiled third-party open-source components. |
 
 ---
 
