@@ -22,7 +22,7 @@ References:
 * **Dual-Engine Configuration:** Manage your routing via declarative `YAML` file for static setups, or drive it dynamically via a **PostgreSQL** database.
 * **Instant Monitoring:** Built-in integration with **Telegram Bot API** for real-time alerting, health checks, and system notifications.
 * **Integrity check:** Self-checking of the executable file throughout all life cycle. Any modification of the executable breaks performing that will show you if your machine is compromised.
-* **Metrics:** Use the monitoring throughout `/metrics` endpoint in the Prometheus format. The result may be used in Grafana UI.
+* **Metrics:** Use the monitoring throughout `/metrics` endpoint in the Prometheus format with per-IP connection and traffic counters. The result may be used in Grafana UI. Setting `serverPort` to zero or a negative value disables the builtin HTTP-server and per-IP statistics collection; in this mode alerts work in a limited way — only route start/stop events are sent.
 
 ## 🦾 Quick start
 

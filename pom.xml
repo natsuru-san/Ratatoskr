@@ -6,13 +6,13 @@
 
     <groupId>karelia.natsuru</groupId>
     <artifactId>ratatoskr.db</artifactId>
-    <version>6.2.0</version>
+    <version>7.1.0</version>
 
     <properties>
         <maven.compiler.source>25</maven.compiler.source>
         <maven.compiler.target>25</maven.compiler.target>
         <project.build.sourceEncoding>UTF-8</project.build.sourceEncoding>
-        <liqui-ver>5.0.4</liqui-ver>
+        <liqui-ver>5.0.5</liqui-ver>
         <dbName>${env.DB_LIQUI_NAME}</dbName>
         <dbSchemaName>${env.DB_LIQUI_SCHEMA}</dbSchemaName>
         <dbHost>${env.DB_LIQUI_HOST}</dbHost>
